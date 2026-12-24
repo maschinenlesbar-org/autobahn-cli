@@ -132,7 +132,7 @@ its end, where the reason is).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/autobahn-cli/blob/main/LICENSING.md)).
 Data: Die Autobahn GmbH des Bundes declares no licence on the API; the Datenlizenz Deutschland –
 Namensnennung 2.0 of its other open data applies by analogy, so name the source
