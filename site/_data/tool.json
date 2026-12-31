@@ -1,0 +1,15 @@
+{
+  "repo": "autobahn-cli",
+  "bin": "autobahn",
+  "example": "autobahn roads",
+  "de": {
+    "title": "Baustellen, Staus und Sperrungen",
+    "by": "Autobahn GmbH",
+    "text": "`autobahn` zeigt für jede Autobahn Baustellen, Verkehrsmeldungen, Sperrungen, Rastplätze, Webcams und Ladesäulen."
+  },
+  "en": {
+    "title": "Roadworks, traffic jams and closures",
+    "by": "Autobahn GmbH",
+    "text": "`autobahn` shows roadworks, traffic reports, closures, rest areas, webcams and charging stations for each motorway."
+  }
+}
