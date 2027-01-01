@@ -200,6 +200,7 @@ tools/pack/          # prepack/postpack: ship the client (dist/node_modules) and
 tools/bump.mjs       # version bump + commit + tag (npm run bump)
 tools/sbom/          # the lockfile-pinned CycloneDX tool of release.yml's SBOM job (not a workspace)
 tsconfig.docs.json   # TypeDoc only: the package entry, with the client read from its sources
+typedoc.json         # TypeDoc only: the link from the API reference back to the tool's page
 ```
 
 - **The client is its own package** so a later MCP app can share it with the CLI. It is
